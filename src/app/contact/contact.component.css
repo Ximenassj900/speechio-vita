@@ -1,0 +1,55 @@
+.container h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #333;
+  }
+  .body {
+    padding: 20px;
+  }
+  .container {
+    max-width: 600px;
+  }
+
+:global(.swal2-popup) {
+  font-size: 16px !important;
+  width: 90% !important;
+  max-width: 400px !important;
+  border-radius: 12px !important;
+}
+
+:global(.swal2-title) {
+  font-size: 20px !important;
+  margin-bottom: 16px !important;
+}
+
+:global(.swal2-content) {
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+
+:global(.swal2-confirm) {
+  font-size: 16px !important;
+  padding: 12px 24px !important;
+  border-radius: 8px !important;
+}
+
+:global(.swal2-icon) {
+  margin: 16px auto !important;
+}
+
+/* Para pantallas muy pequeñas */
+@media (max-width: 400px) {
+  :global(.swal2-popup) {
+    width: 95% !important;
+    margin: 0 auto !important;
+  }
+  
+  :global(.swal2-title) {
+    font-size: 18px !important;
+  }
+  
+  :global(.swal2-content) {
+    font-size: 13px !important;
+  }
+}

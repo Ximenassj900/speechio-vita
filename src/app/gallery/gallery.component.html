@@ -1,0 +1,30 @@
+<div id="gallery" class="gallery-section">
+  <h2>Galería de Productos</h2>
+  <div class="products">
+    
+    <div class="product-card" *ngFor="let producto of productos">
+      <div class="product-image">
+        <img [src]="producto.imagen" [alt]="producto.nombre">
+      </div>
+      <div class="product-info">
+        <h3>{{ producto.nombre }}</h3>
+        <div class="rating">
+          {{ getStars(producto.rating) }}
+        </div>
+        <p class="price">
+          Precio: <span class="original-price">{{ formatPrice(producto.precio) }}</span><br>
+          💳 Hasta 12 meses sin interés de <span class="monthly-price">{{ formatPrice(producto.precioMensual) }}</span>
+        </p>
+        <ul class="features">
+          <li *ngFor="let caracteristica of producto.caracteristicas">{{ caracteristica }}</li>
+        </ul>
+        
+        <button class="add-to-cart-btn" (click)="agregarAlCarrito(producto)">
+          <i class="fas fa-shopping-cart"></i>
+          Agregar al Carrito
+        </button>
+      </div>
+    </div>
+
+  </div>
+</div>

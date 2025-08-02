@@ -1,0 +1,95 @@
+
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.productos-header {
+  text-align: center;
+  padding: 30px 20px;
+  background: linear-gradient(to right, #ffffff, #ffffff);
+  color: rgb(0, 0, 0);
+}
+
+.productos-header h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.productos-header p {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.productos-contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.producto {
+  position: relative;
+  width: 350px;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.4s;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.producto:hover {
+  transform: scale(1.05);
+}
+
+.producto-imagen {
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  filter: grayscale(100%);
+  transition: filter 0.3s;
+}
+
+.producto:hover .producto-imagen {
+  filter: grayscale(0);
+}
+
+.producto-detalle {
+  padding: 20px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.producto-detalle h3 {
+  font-size: 1.5rem;
+  color: #292a2b;
+  margin-bottom: 10px;
+}
+
+.producto-detalle p {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.btn-detalle {
+  display: inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(to right, #007BFF, #00C6FF);
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.btn-detalle:hover {
+  background: linear-gradient(to right, #0056b3, #008CFF);
+}
